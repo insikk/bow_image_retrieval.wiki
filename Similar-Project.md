@@ -1,0 +1,1 @@
+https://github.com/imatge-upc/retrieval-2016-icmr/tree/master/bow_pipeline
